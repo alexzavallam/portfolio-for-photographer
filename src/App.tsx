@@ -35,7 +35,7 @@ export default function App() {
           <nav className="hidden md:flex items-center gap-10 text-sm tracking-widest uppercase text-[#8a8278]">
             {["Gallery", "About", "Contact"].map((l) => <a key={l} href={`#${l.toLowerCase().replace(" ", "-")}`} className="hover:text-[#f0ebe3] transition-colors duration-200">{l}</a>)}
           </nav>
-          <button className="md:hidden text-[#8a8278] hover:text-[#f0ebe3]" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menú">
+          <button className="md:hidden text-[#8a8278] hover:text-[#f0ebe3]" onClick={() => setMenuOpen(!menuOpen)} aria-label="Open navigation menu">
             <svg width="22" height="16" viewBox="0 0 22 16" fill="none"><line x1="0" y1="1" x2="22" y2="1" stroke="currentColor" strokeWidth="1.5" /><line x1="0" y1="8" x2="22" y2="8" stroke="currentColor" strokeWidth="1.5" /><line x1="0" y1="15" x2="22" y2="15" stroke="currentColor" strokeWidth="1.5" /></svg>
           </button>
         </div>
@@ -60,7 +60,7 @@ export default function App() {
         </div>
       </section>
 
-      <section id="galería" className="max-w-7xl mx-auto px-6 md:px-12 py-28">
+      <section id="gallery" className="max-w-7xl mx-auto px-6 md:px-12 py-28">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div><p className="text-xs tracking-[0.3em] uppercase text-[#c4a46b] mb-3">Sample imagery</p><h2 className="font-['Fraunces'] font-light text-[clamp(2rem,5vw,4rem)] leading-none">Selected work</h2></div>
           <div className="flex gap-1 flex-wrap">{CATEGORIES.map((cat) => <button key={cat} onClick={() => setActive(cat)} className={`px-4 py-2 text-xs tracking-widest uppercase transition-all duration-200 border ${active === cat ? "border-[#c4a46b] text-[#c4a46b] bg-[#c4a46b]/5" : "border-[#2a2724] text-[#8a8278] hover:border-[#8a8278] hover:text-[#f0ebe3]"}`}>{cat}</button>)}</div>
@@ -69,7 +69,7 @@ export default function App() {
         <p className="mt-8 text-xs text-[#8a8278]">The photographs in this gallery are temporary sample images, not examples of my own work.</p>
       </section>
 
-      <section id="sobre-mí" className="border-t border-[#2a2724] py-28">
+      <section id="about" className="border-t border-[#2a2724] py-28">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-[5fr_7fr] gap-16 items-center">
           <div className="relative"><div className="bg-[#141310] overflow-hidden"><img src="https://images.unsplash.com/photo-1736262709302-63248af6b05e?w=700&h=900&fit=crop&auto=format" alt="Imagen de muestra para ilustrar el área de presentación personal" className="w-full object-cover" style={{ aspectRatio: "7/9" }} /></div><div className="absolute -bottom-6 -right-6 w-32 h-32 border border-[#c4a46b]/30 hidden md:block" aria-hidden /></div>
           <div className="md:pl-8">
@@ -98,7 +98,7 @@ export default function App() {
         </div>
       </section>
 
-      <section id="contacto" className="border-t border-[#2a2724] py-28">
+      <section id="contact" className="border-t border-[#2a2724] py-28">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-[1fr_1fr] gap-20">
           <div>
             <p className="text-xs tracking-[0.3em] uppercase text-[#c4a46b] mb-5">Contacto</p>
