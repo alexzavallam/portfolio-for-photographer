@@ -356,10 +356,10 @@ export default function App() {
               <div className="h-full flex flex-col justify-center">
                 <div className="w-10 h-px bg-[#c4a46b] mb-6" />
                 <p className="font-['Fraunces'] italic text-2xl text-[#f0ebe3] mb-3">
-                  Mensaje recibido.
+                  Vista previa completada.
                 </p>
                 <p className="text-sm text-[#8a8278]">
-                  Este formulario aún no envía mensajes. Puedes contactarme mediante GitHub.
+                  Esta es solo una demostración: el formulario no envía ni almacena mensajes. Puedes contactarme mediante GitHub.
                 </p>
               </div>
             ) : (
