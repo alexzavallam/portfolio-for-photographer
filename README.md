@@ -33,4 +33,4 @@ The repository contains the application scaffold and design implementation. Repl
 
 ## Author
 
-Alex Zavalla — https://github.com/alexzavallam
+Alexis Zavalla — https://github.com/alexzavallam
