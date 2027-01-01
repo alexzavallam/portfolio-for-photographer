@@ -178,7 +178,7 @@ export default function App() {
             className="text-[10px] tracking-[0.25em] uppercase text-[#8a8278]"
             style={{ writingMode: "vertical-lr" }}
           >
-            Alex Zavalla · Portfolio
+            Alexis Zavalla · Portfolio
           </span>
           <div className="w-px h-16 bg-[#2a2724]" />
         </div>
@@ -413,7 +413,7 @@ export default function App() {
       {/* ── FOOTER ── */}
       <footer className="border-t border-[#2a2724] py-8">
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#3a3732] tracking-widest uppercase">
-          <span>© Alex Zavalla · Portfolio en desarrollo</span>
+          <span>© Alexis Zavalla · Portfolio en desarrollo</span>
           <span className="font-['Fraunces'] italic text-[#8a8278] normal-case tracking-normal text-sm">
             La luz que permanece
           </span>
