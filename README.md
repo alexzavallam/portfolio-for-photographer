@@ -1,10 +1,10 @@
-# Photography Portfolio
+# Alexis Zavalla — Photography Portfolio
 
-A photography portfolio website project built with React, TypeScript, Vite and Tailwind CSS.
+A photography portfolio website project exploring the relationship between photography, filmmaking, visual storytelling and digital design.
 
-## Purpose
+## Creative direction
 
-This project is intended to present photographic work through an editorial, image-led web experience. The visual direction and implementation are being iterated; the repository should be treated as a work in progress until its galleries, content and deployment are reviewed.
+The project follows a cinematic, editorial and image-led direction. It began as a design exploration in Figma and is being refined through iterative implementation. The current gallery images are temporary samples retained to help evaluate composition, rhythm and layout; they are not presented as photographs made by Alexis Zavalla.
 
 ## Technology
 
@@ -20,7 +20,7 @@ npm install
 npm run dev
 ```
 
-Create a production build:
+Create and preview a production build:
 
 ```bash
 npm run build
@@ -29,8 +29,16 @@ npm run preview
 
 ## Development status
 
-The repository contains the application scaffold and design implementation. Replace sample content with selected, rights-cleared photographs and verify all navigation, responsive layouts and image loading before presenting it as a finished portfolio.
+This repository contains an evolving portfolio implementation. The sample imagery is intentionally retained for now and should be replaced only when a curated set of owned or properly licensed photographs is ready. Before presenting the site as a finished portfolio, review content, responsive behavior, accessibility, image loading and the production build.
+
+The contact section currently links to the project repository; no message form or message-receiving backend is configured.
 
 ## Author
 
-Alexis Zavalla — https://github.com/alexzavallam
+**Alexis Zavalla** — Creative Technologist · Photographer · Filmmaker · Developer
+
+- GitHub: https://github.com/alexzavallam
+
+---
+
+*Photography is a way of seeing; design gives that vision a place to live.*
