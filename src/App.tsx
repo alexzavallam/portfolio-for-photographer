@@ -188,7 +188,7 @@ export default function App() {
       <section id="galería" className="max-w-7xl mx-auto px-6 md:px-12 py-28">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div>
-            <p className="text-xs tracking-[0.3em] uppercase text-[#c4a46b] mb-3">Trabajo</p>
+            <p className="text-xs tracking-[0.3em] uppercase text-[#c4a46b] mb-3">Imágenes de referencia</p>
             <h2 className="font-['Fraunces'] font-light text-[clamp(2rem,5vw,4rem)] leading-none">
               Selección
             </h2>
@@ -273,9 +273,9 @@ export default function App() {
 
             <div className="mt-12 grid grid-cols-3 gap-6 border-t border-[#2a2724] pt-10">
               {[
-                ["12+", "Años de experiencia"],
-                ["340", "Proyectos completados"],
-                ["28", "Premios recibidos"],
+                ["Foto", "Fotografía"],
+                ["Film", "Filmmaking"],
+                ["Tech", "Tecnología"],
               ].map(([n, l]) => (
                 <div key={l}>
                   <p className="font-['Fraunces'] text-3xl font-light text-[#c4a46b]">{n}</p>
@@ -290,7 +290,7 @@ export default function App() {
       {/* ── SERVICES ── */}
       <section className="border-t border-[#2a2724] py-28 bg-[#0f0e0c]">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
-          <p className="text-xs tracking-[0.3em] uppercase text-[#c4a46b] mb-5">Servicios</p>
+          <p className="text-xs tracking-[0.3em] uppercase text-[#c4a46b] mb-5">Áreas de interés</p>
           <h2 className="font-['Fraunces'] font-light text-[clamp(1.75rem,4vw,3rem)] mb-16 max-w-lg leading-snug">
             Cada proyecto, una colaboración
           </h2>
@@ -341,9 +341,7 @@ export default function App() {
 
             <div className="space-y-5 text-sm">
               {[
-                ["Email", "hola@elenavoss.com"],
-                ["Teléfono", "+34 612 345 678"],
-                ["Instagram", "@elenavoss.foto"],
+                ["GitHub", "github.com/alexzavallam"],
               ].map(([label, val]) => (
                 <div key={label} className="flex gap-6 items-baseline">
                   <span className="text-[#8a8278] text-xs tracking-widest uppercase w-20">{label}</span>
@@ -371,10 +369,11 @@ export default function App() {
                   { id: "email", label: "Email", type: "email", placeholder: "tu@email.com" },
                 ].map((f) => (
                   <div key={f.id}>
-                    <label className="block text-xs tracking-widest uppercase text-[#8a8278] mb-2">
+                    <label htmlFor={f.id} className="block text-xs tracking-widest uppercase text-[#8a8278] mb-2">
                       {f.label}
                     </label>
                     <input
+                      id={f.id}
                       type={f.type}
                       required
                       placeholder={f.placeholder}
@@ -385,10 +384,11 @@ export default function App() {
                   </div>
                 ))}
                 <div>
-                  <label className="block text-xs tracking-widest uppercase text-[#8a8278] mb-2">
+                  <label htmlFor="contact-message" className="block text-xs tracking-widest uppercase text-[#8a8278] mb-2">
                     Mensaje
                   </label>
                   <textarea
+                    id="contact-message"
                     required
                     rows={4}
                     placeholder="Cuéntame sobre tu proyecto..."
