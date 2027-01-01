@@ -99,7 +99,7 @@ export default function App() {
       >
         <div className="max-w-7xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
           <a href="#" className="font-['Fraunces'] text-lg tracking-wide text-[#f0ebe3]">
-            Elena&nbsp;Voss
+            Alex&nbsp;Zavalla
           </a>
           <nav className="hidden md:flex items-center gap-10 text-sm tracking-widest uppercase text-[#8a8278]">
             {["Galería", "Sobre mí", "Contacto"].map((l) => (
@@ -153,7 +153,7 @@ export default function App() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 pb-20 w-full">
           <p className="text-xs tracking-[0.3em] uppercase text-[#c4a46b] mb-4">
-            Fotografía de autor · Madrid
+            Fotografía · Filmmaking · Narrativa visual
           </p>
           <h1
             className="font-['Fraunces'] font-light text-[clamp(3rem,9vw,8rem)] leading-[0.95] tracking-tight text-[#f0ebe3]"
@@ -162,7 +162,7 @@ export default function App() {
             La luz<br />que permanece
           </h1>
           <p className="mt-6 text-[#8a8278] text-sm tracking-wide max-w-xs">
-            Retratos, paisajes y editorials para marcas y personas que entienden la diferencia.
+            Un espacio en desarrollo para reunir fotografía, proyectos audiovisuales y experimentación visual.
           </p>
 
           <div className="mt-12 flex items-center gap-3 text-[#8a8278]">
@@ -178,7 +178,7 @@ export default function App() {
             className="text-[10px] tracking-[0.25em] uppercase text-[#8a8278]"
             style={{ writingMode: "vertical-lr" }}
           >
-            2024 · Portfolio
+            Alex Zavalla · Portfolio
           </span>
           <div className="w-px h-16 bg-[#2a2724]" />
         </div>
@@ -261,15 +261,13 @@ export default function App() {
             </h2>
             <div className="space-y-4 text-[#8a8278] text-sm leading-relaxed max-w-md">
               <p>
-                Con más de doce años documentando instantes entre Madrid y Buenos Aires, mi trabajo
-                busca la emoción que vive justo antes de que el sujeto olvide la cámara.
+                Trabajo entre fotografía, filmmaking y tecnología. Me interesa construir relatos visuales
+                con una mirada editorial y conectar la creatividad con herramientas digitales.
               </p>
               <p>
-                Especializada en retratos editoriales, campañas de moda y fotografía de paisaje de
-                larga exposición. Colaboro con publicaciones como{" "}
-                <span className="text-[#f0ebe3]">ICON</span>,{" "}
-                <span className="text-[#f0ebe3]">Vogue España</span> y{" "}
-                <span className="text-[#f0ebe3]">El País Semanal</span>.
+                Este portafolio se encuentra en desarrollo. Las imágenes actuales son referencias visuales
+                de muestra y deben sustituirse por fotografías propias antes de presentar el sitio
+                como una selección de trabajos realizados.
               </p>
             </div>
 
@@ -338,7 +336,7 @@ export default function App() {
               Hablemos de tu proyecto
             </h2>
             <p className="text-sm text-[#8a8278] max-w-xs leading-relaxed mb-12">
-              Disponible para proyectos en España y a nivel internacional. Respondo en 24 horas hábiles.
+              Este formulario es una demostración de interfaz. El envío de mensajes todavía no está conectado.
             </p>
 
             <div className="space-y-5 text-sm">
@@ -363,7 +361,7 @@ export default function App() {
                   Mensaje recibido.
                 </p>
                 <p className="text-sm text-[#8a8278]">
-                  Gracias por escribir. Estaré en contacto pronto.
+                  Este formulario aún no envía mensajes. Puedes contactarme mediante GitHub.
                 </p>
               </div>
             ) : (
@@ -415,7 +413,7 @@ export default function App() {
       {/* ── FOOTER ── */}
       <footer className="border-t border-[#2a2724] py-8">
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#3a3732] tracking-widest uppercase">
-          <span>© 2024 Elena Voss · Todos los derechos reservados</span>
+          <span>© Alex Zavalla · Portfolio en desarrollo</span>
           <span className="font-['Fraunces'] italic text-[#8a8278] normal-case tracking-normal text-sm">
             La luz que permanece
           </span>
