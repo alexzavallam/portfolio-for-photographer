@@ -34,7 +34,7 @@ This repository contains an evolving portfolio implementation. It should be trea
 
 ## Maintainer
 
-**Alex Zavalla** — photographer, filmmaker and creative technologist.
+**Alexis Zavalla** — photographer, filmmaker and creative technologist.
 
 - GitHub: [@alexzavallam](https://github.com/alexzavallam)
 
